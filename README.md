@@ -10,7 +10,7 @@ I bring command-center discipline to software: clear ownership, measurable quali
 |---|---|---|
 | **LuminaPath** | *Faith. Mind. Meaning.* A daily routine of Scripture, prayer, thinking exercises and small actions. Works offline. Web + mobile. | [luminapath.gorgy.org](https://luminapath.gorgy.org) |
 | **EduCore** | Modular learning platform (LMS) with signed, verified module releases | [educore.luminapath.org](https://educore.luminapath.org) |
-| **WCC: Workforce Command Center** | Service-delivery command center for cases, SLAs and team performance | [wcc.gorgy.org](https://wcc.gorgy.org) (demo) |
+| **WCC: Workforce Command Center** | Service-delivery workforce command center for cases, SLAs and team performance | [wcc.gorgy.org](https://wcc.gorgy.org) (demo) |
 | **OnCue** | Task and plan manager | [oncue.gorgy.org](https://oncue.gorgy.org) |
 | **Color Lab: Sorting Puzzle** | Offline-first Android puzzle game | Coming to Google Play |
 | **gorgy.org** | My home on the web | [gorgy.org](https://gorgy.org) |
